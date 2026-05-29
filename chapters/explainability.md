@@ -105,3 +105,8 @@
 - **Algorithms to Estimate Shapley Value Feature Attributions (Arxiv 2022)**
   - Hugh Chen, Ian C. Covert, Scott M. Lundberg, Su-In Lee
   - [[Paper]](https://arxiv.org/abs/2207.07605)
+
+- **Towards Feedback-to-Plan Decisions for Self-Evolving LLM Agents in CUDA Kernel Generation (ICML 2026)**
+  - Yee Hin Chong, Jiaming Wu, Youhui Zhang, Peng Qu
+  - [[Paper]](https://arxiv.org/abs/2605.26720)
+  - [[Code]](https://github.com/yuxuan-z19/cudanalyst)
